@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200">
+<defs><linearGradient id="laiton" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3D597"/><stop offset="1" stop-color="#8A6126"/></linearGradient></defs>
+<polygon points="0,-82 -8,0 0,0" fill="#C4572A"/><polygon points="0,-82 8,0 0,0" fill="#93360F"/>
+<polygon points="0,82 -8,0 0,0" fill="#2A6383"/><polygon points="0,82 8,0 0,0" fill="#0F3B52"/>
+<circle r="7" fill="url(#laiton)"/><circle r="2.4" fill="#5A3E14"/>
+</svg>
